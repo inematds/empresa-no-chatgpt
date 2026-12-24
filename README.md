@@ -53,6 +53,33 @@ Código do telefone, documento e selfie são comigo. No fim, prints e o que falt
 - **Depois:** INEMATDS LTDA criada pelo agente em ~10 minutos, loja online, **inema.club verificado** por DNS, categoria "Empresa de IA". Status: rascunho até a verificação de identidade do dono.
 - Fonte do recurso: [OpenAI, "Empresas no ChatGPT"](https://openai.com/pt-BR/index/introducing-businesses-chatgpt/) (beta; regras podem mudar).
 
+## Quanto custa
+
+O guia e o kit são gratuitos. À mão, você só precisa de uma conta do ChatGPT, e a grátis serve. Se quiser que um agente preencha o cadastro, precisa de um plano pago do Claude: confira o preço no site oficial. Nada no kit cobra por uso de IA.
+
+- **🧠 IA:** O ChatGPT responde às 8 perguntas do teste. O Claude Code, opcional, preenche o cadastro no seu navegador e gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Os programas que conferem a ficha e o registro TXT do site rodam no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Só se você usar o programa que cria o TXT: ele chama a API do Cloudflare com o seu token. O kit não informa preço; confira no site oficial.
+
+## O que vem no kit
+
+Este kit serve para você cadastrar a sua empresa no ChatGPT com os dados certos, provar que ela é sua e comparar o que ele diz dela antes e depois. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Teste do antes e depois](kit/1-teste-o-que-o-chatgpt-diz.md)**: traz 8 perguntas para colar no ChatGPT e uma tabela para anotar o que ele diz da sua empresa hoje e 7 dias depois.
+- **[Ficha do perfil](kit/2-ficha-do-perfil.md)**: lista os dados que o cadastro pede e traz um modelo de descrição para caber em 300 caracteres.
+- **[19 dicas de um cadastro real](kit/3-dicas.md)**: conta o que aprendemos antes, durante e depois do nosso cadastro, com os erros que você pode evitar.
+- **[Pedido pronto para o agente de IA](automatico/PEDIDO-AGENTE.md)**: orienta o agente a fazer o cadastro no seu navegador e a parar para perguntar antes de enviar.
+
+**O que vem junto**
+
+- **[Conferidor da ficha](kit/conferir_perfil.py)**: confere o tamanho da descrição e avisa se nome, site ou telefone que você anotou não batem. Pede Python.
+- **[Exemplo de ficha preenchida](kit/exemplo-ficha.json)**: mostra a ficha da nossa empresa no formato que o conferidor lê, para você copiar e trocar os dados.
+- **[Criador do registro do site](automatico/txt_cloudflare.py)**: cria no Cloudflare o registro TXT, código que prova que o site é seu. Pede Python e chave de acesso da sua conta.
+- **[Verificador do registro](automatico/conferir_txt.sh)**: mostra se o código de prova do site já aparece na internet, em qualquer provedor. Roda no terminal e pede o dig.
+- **[Testes dos programas](tests/test_kit.py)**: confere em 10 casos se o conferidor da ficha e o criador do registro funcionam como devem. Pede Python.
+
 ---
 
 ## Instalação técnica

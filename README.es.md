@@ -53,6 +53,33 @@ Yo me encargo del código del teléfono, el documento y la selfie. Al final, cap
 - **Después:** INEMATDS LTDA creada por el agente en unos 10 minutos, tienda online, **inema.club verificado** por DNS, categoría «Empresa de IA». Estado: borrador hasta que el propietario verifique su identidad.
 - Fuente de la función: [OpenAI, «Empresas en ChatGPT»](https://openai.com/pt-BR/index/introducing-businesses-chatgpt/) (beta; las reglas pueden cambiar).
 
+## Cuánto cuesta
+
+La guía y el kit son gratis. A mano, solo necesitas una cuenta de ChatGPT, y la gratuita sirve. Si quieres que un agente complete el registro, necesitas un plan pago de Claude: consulta el precio en el sitio oficial. Nada en el kit cobra por uso de IA.
+
+- **🧠 IA:** ChatGPT responde las 8 preguntas de la prueba. Claude Code, opcional, completa el registro en tu navegador y consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Los programas que revisan la ficha y el registro TXT del sitio se ejecutan en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Solo si usas el programa que crea el TXT: llama a la API de Cloudflare con tu token. El kit no informa el precio; consúltalo en el sitio oficial.
+
+## Qué incluye el kit
+
+Este kit te ayuda a registrar tu empresa en ChatGPT con los datos correctos, demostrar que es tuya y comparar lo que dice de ella antes y después. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Prueba del antes y el después (en portugués)](kit/1-teste-o-que-o-chatgpt-diz.md)**: trae 8 preguntas para pegar en ChatGPT y una tabla para anotar lo que dice de tu empresa hoy y 7 días después.
+- **[Ficha del perfil (en portugués)](kit/2-ficha-do-perfil.md)**: enumera los datos que pide el registro y trae un modelo de descripción para que quepa en 300 caracteres.
+- **[19 consejos de un registro real (en portugués)](kit/3-dicas.md)**: cuenta lo que aprendimos antes, durante y después de nuestro registro, con los errores que puedes evitar.
+- **[Solicitud lista para el agente de IA (en portugués)](automatico/PEDIDO-AGENTE.md)**: le indica al agente cómo hacer el registro en tu navegador y que se detenga a preguntar antes de enviar.
+
+**Lo que viene incluido**
+
+- **[Revisor de la ficha](kit/conferir_perfil.py)**: revisa la longitud de la descripción y te avisa si el nombre, el sitio web o el teléfono que anotaste no coinciden. Requiere Python.
+- **[Ejemplo de ficha completada](kit/exemplo-ficha.json)**: muestra la ficha de nuestra empresa en el formato que lee el revisor, para que la copies y cambies los datos.
+- **[Creador del registro del sitio web](automatico/txt_cloudflare.py)**: crea en Cloudflare el registro TXT, el código que demuestra que el sitio web es tuyo. Requiere Python y una clave de acceso de tu cuenta.
+- **[Verificador del registro](automatico/conferir_txt.sh)**: muestra si el código de prueba del sitio web ya aparece en internet, con cualquier proveedor. Se ejecuta en la terminal y requiere dig.
+- **[Pruebas de los programas](tests/test_kit.py)**: comprueba en 10 casos si el revisor de la ficha y el creador del registro funcionan como deben. Requiere Python.
+
 ---
 
 ## Instalación técnica

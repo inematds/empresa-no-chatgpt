@@ -149,7 +149,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -193,7 +193,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In a nutshell</span>
+  <span class="kicker chip">What this kit is for</span>
   <p><strong>Business on ChatGPT</strong> is a free kit to help you claim your business profile in the <strong>ChatGPT Business Hub</strong> (launched by OpenAI in November 2026), much like a Google Business Profile. It is for anyone with a shop, practice, office, or online business. It includes a test of what ChatGPT says about you today, a form to fill in, tips on what went wrong for us, and a ready-made prompt for an AI agent to register your business in your browser. <strong>Doing it yourself requires only a ChatGPT account, including a free account, and costs nothing.</strong> The agent option is optional and uses Claude Code, made by another company (Anthropic), and requires a paid Claude plan and a computer with Chrome.</p>
   <p><strong>What the profile doesn’t do:</strong> it corrects your identity (the right business, the right details, no confusion with similar names), but <strong>it doesn’t make ChatGPT recommend you</strong>. To get recommended, see <a href="#recomendado">Getting recommended is a separate task</a>.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Your business on ChatGPT: the before test, the profile form, proving it is yours, the right description, the agent does it for you, after registration" loading="lazy" style="width:100%;display:block"></figure>
@@ -293,6 +293,55 @@
     <div class="card"><h3>🧩 Extensions can get in the way</h3><p>A browser extension opened over the page and hijacked keystrokes. Close your extensions or use a clean window.</p></div>
     <div class="card"><h3>🪪 Without identity verification, it is a draft</h3><p>Your ID and selfie unlock the dashboard, business agent, and full editing access.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. Doing it yourself, you only need a ChatGPT account, and a free account works. If you want an agent to fill in the registration, you need a paid Claude plan: check the price on the official website. Nothing in the kit charges for AI usage.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>ChatGPT answers the 8 test questions. Claude Code, which is optional, fills in the registration in your browser and uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The programs that check the form and your site's TXT record run on your computer, without using any AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Only if you use the program that creates the TXT record: it calls the Cloudflare API with your token. The kit doesn't list a price; check the official website.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Test what ChatGPT says about your business, before and after</td><td data-l="Who does it">🧠 ChatGPT</td><td data-l="What it uses">your account's limit, even on a free account</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Fill in the profile form</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Check the form on your computer</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Register by hand</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Or ask the agent to register for you (optional)</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Create the TXT record in Cloudflare (optional)</td><td data-l="Who does it">🔌 Cloudflare API</td><td data-l="What it uses">check the official website</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Check whether the TXT record already shows up on the internet</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The kit doesn't choose an AI model: it uses whatever is open in ChatGPT or Claude Code. The Cloudflare token stays in the <code>CLOUDFLARE_API_TOKEN</code> variable, on your computer.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you register your business on ChatGPT with the right details, prove it's yours, and compare what ChatGPT says about it before and after. You get everything in the list below. The kit is free and you can do everything by hand; the programs are optional and require Python or a terminal, and the AI agent requires a paid Claude plan.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Before-and-after test (in Portuguese)</strong><span>gives you 8 questions to paste into ChatGPT and a table to note what it says about your business today and 7 days later.</span></div></li>
+<li><div><strong>Profile form (in Portuguese)</strong><span>lists the details the registration asks for and includes a description template that fits within 300 characters.</span></div></li>
+<li><div><strong>19 tips from a real registration (in Portuguese)</strong><span>shares what we learned before, during, and after our registration, with the mistakes you can avoid.</span></div></li>
+<li><div><strong>Ready-made prompt for the AI agent (in Portuguese)</strong><span>guides the agent to register your business in your browser and to stop and ask before submitting.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What else is included</h3>
+<ul class="lista sim">
+<li><div><strong>Form checker</strong><span>checks the length of your description and warns you if the name, website, or phone number you entered don't match. Requires Python.</span></div></li>
+<li><div><strong>Sample completed form</strong><span>shows our business's form in the format the checker reads, so you can copy it and swap in your details.</span></div></li>
+<li><div><strong>Site record creator</strong><span>creates the TXT record in Cloudflare, the code that proves the site is yours. Requires Python and an access key for your account.</span></div></li>
+<li><div><strong>Record checker</strong><span>shows whether your site's proof code is already visible on the internet, with any provider. Runs in the terminal and requires dig.</span></div></li>
+<li><div><strong>Program tests</strong><span>checks in 10 cases whether the form checker and the record creator work as they should. Requires Python.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

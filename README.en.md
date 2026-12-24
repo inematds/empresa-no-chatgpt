@@ -53,6 +53,33 @@ I’ll handle the phone code, document, and selfie. At the end, provide screensh
 - **After:** INEMATDS LTDA created by the agent in ~10 minutes, online store, **inema.club verified** via DNS, category “AI company.” Status: draft until the owner’s identity is verified.
 - Feature source: [OpenAI, “Businesses on ChatGPT”](https://openai.com/pt-BR/index/introducing-businesses-chatgpt/) (beta; rules may change).
 
+## How much it costs
+
+The guide and the kit are free. Doing it yourself, you only need a ChatGPT account, and a free account works. If you want an agent to fill in the registration, you need a paid Claude plan: check the price on the official website. Nothing in the kit charges for AI usage.
+
+- **🧠 AI:** ChatGPT answers the 8 test questions. Claude Code, which is optional, fills in the registration in your browser and uses your plan's limit.
+- **⚙️ Software, no AI:** The programs that check the form and your site's TXT record run on your computer, without using any AI.
+- **🔌 External service:** Only if you use the program that creates the TXT record: it calls the Cloudflare API with your token. The kit doesn't list a price; check the official website.
+
+## What’s in the kit
+
+This kit helps you register your business on ChatGPT with the right details, prove it's yours, and compare what ChatGPT says about it before and after. Here’s what you get:
+
+**The main pieces**
+
+- **[Before-and-after test (in Portuguese)](kit/1-teste-o-que-o-chatgpt-diz.md)**: gives you 8 questions to paste into ChatGPT and a table to note what it says about your business today and 7 days later.
+- **[Profile form (in Portuguese)](kit/2-ficha-do-perfil.md)**: lists the details the registration asks for and includes a description template that fits within 300 characters.
+- **[19 tips from a real registration (in Portuguese)](kit/3-dicas.md)**: shares what we learned before, during, and after our registration, with the mistakes you can avoid.
+- **[Ready-made prompt for the AI agent (in Portuguese)](automatico/PEDIDO-AGENTE.md)**: guides the agent to register your business in your browser and to stop and ask before submitting.
+
+**What else is included**
+
+- **[Form checker](kit/conferir_perfil.py)**: checks the length of your description and warns you if the name, website, or phone number you entered don't match. Requires Python.
+- **[Sample completed form](kit/exemplo-ficha.json)**: shows our business's form in the format the checker reads, so you can copy it and swap in your details.
+- **[Site record creator](automatico/txt_cloudflare.py)**: creates the TXT record in Cloudflare, the code that proves the site is yours. Requires Python and an access key for your account.
+- **[Record checker](automatico/conferir_txt.sh)**: shows whether your site's proof code is already visible on the internet, with any provider. Runs in the terminal and requires dig.
+- **[Program tests](tests/test_kit.py)**: checks in 10 cases whether the form checker and the record creator work as they should. Requires Python.
+
 ---
 
 ## Technical setup
